@@ -17,9 +17,9 @@ Welcome to my GitHub profile!
 
 - Python
 - C / C++
-- Pandas- Basic /numpy
+- Pandas /numpy
 - HTML / CSS  Basic
-- Git & GitHub Basic
+
 
 📂 Projects
 
